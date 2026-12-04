@@ -29,7 +29,10 @@ void main() {
 
     test('rutas relativas pasan a URL absoluta del sitio', () {
       final p = Producto.desdeVista(vista);
-      expect(p.imagenes.first.src, 'https://www.glperu.com/assets/imagenes/tc2-rojo.webp');
+      expect(
+        p.imagenes.first.src,
+        'https://www.glperu.com/assets/imagenes/tc2-rojo.webp',
+      );
       expect(p.imagenes.last.src, 'https://cdn.example/x.webp');
     });
 
@@ -46,7 +49,11 @@ void main() {
 
   test('buscarLocal: todas las palabras, sin acentos ni signos', () {
     final ps = [
-      Producto.desdeVista({'id': 1, 'nombre': 'TC2-160', 'categoria': 'Cargueros'}),
+      Producto.desdeVista({
+        'id': 1,
+        'nombre': 'TC2-160',
+        'categoria': 'Cargueros',
+      }),
       Producto.desdeVista({'id': 2, 'nombre': 'S11', 'categoria': 'VMP'}),
     ];
     expect(buscarLocal(ps, 'tc2 160').map((p) => p.nombre), ['TC2-160']);

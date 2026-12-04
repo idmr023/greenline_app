@@ -25,15 +25,25 @@ class ApiClient {
   ApiClient({http.Client? client}) : _client = client ?? http.Client();
   final http.Client _client;
 
-  Future<dynamic> post(String path, Map<String, dynamic> body, {String? token}) =>
-      _enviar('POST', path, body: body, token: token);
+  Future<dynamic> post(
+    String path,
+    Map<String, dynamic> body, {
+    String? token,
+  }) => _enviar('POST', path, body: body, token: token);
 
   Future<dynamic> get(String path, {String? token}) =>
       _enviar('GET', path, token: token);
 
-  Future<dynamic> _enviar(String metodo, String path,
-      {Map<String, dynamic>? body, String? token}) async {
-    final aviso = Timer(coldStartUmbral, () => despertandoServidor.value = true);
+  Future<dynamic> _enviar(
+    String metodo,
+    String path, {
+    Map<String, dynamic>? body,
+    String? token,
+  }) async {
+    final aviso = Timer(
+      coldStartUmbral,
+      () => despertandoServidor.value = true,
+    );
     try {
       final req = http.Request(metodo, Uri.parse('${Config.apiUrl}$path'))
         ..headers['Content-Type'] = 'application/json';

@@ -16,24 +16,31 @@ final router = GoRouter(
     StatefulShellRoute.indexedStack(
       builder: (context, state, shell) => _Shell(shell: shell),
       branches: [
-        StatefulShellBranch(routes: [
-          GoRoute(path: '/', builder: (_, _) => const CatalogoPage()),
-        ]),
-        StatefulShellBranch(routes: [
-          GoRoute(path: '/tiendas', builder: (_, _) => const TiendasPage()),
-        ]),
-        StatefulShellBranch(routes: [
-          GoRoute(path: '/citas', builder: (_, _) => const CitasPage()),
-        ]),
-        StatefulShellBranch(routes: [
-          GoRoute(
-            path: '/vehiculo',
-            builder: (_, _) => const ProximamentePage(
-              titulo: 'Mi vehículo',
-              detalle: 'Aquí verás tu moto, su llave NFC y el GPS. Próximamente.',
+        StatefulShellBranch(
+          routes: [GoRoute(path: '/', builder: (_, _) => const CatalogoPage())],
+        ),
+        StatefulShellBranch(
+          routes: [
+            GoRoute(path: '/tiendas', builder: (_, _) => const TiendasPage()),
+          ],
+        ),
+        StatefulShellBranch(
+          routes: [
+            GoRoute(path: '/citas', builder: (_, _) => const CitasPage()),
+          ],
+        ),
+        StatefulShellBranch(
+          routes: [
+            GoRoute(
+              path: '/vehiculo',
+              builder: (_, _) => const ProximamentePage(
+                titulo: 'Mi vehículo',
+                detalle:
+                    'Aquí verás tu moto, su llave NFC y el GPS. Próximamente.',
+              ),
             ),
-          ),
-        ]),
+          ],
+        ),
       ],
     ),
     GoRoute(
@@ -70,7 +77,9 @@ class _Shell extends StatelessWidget {
             valueListenable: despertandoServidor,
             builder: (_, despertando, _) => despertando
                 ? MaterialBanner(
-                    content: const Text('Conectando con el servidor, un momento...'),
+                    content: const Text(
+                      'Conectando con el servidor, un momento...',
+                    ),
                     actions: const [SizedBox.shrink()],
                   )
                 : const SizedBox.shrink(),
@@ -83,10 +92,22 @@ class _Shell extends StatelessWidget {
         onDestinationSelected: (i) =>
             shell.goBranch(i, initialLocation: i == shell.currentIndex),
         destinations: const [
-          NavigationDestination(icon: Icon(Icons.home_outlined), label: 'Inicio'),
-          NavigationDestination(icon: Icon(Icons.store_outlined), label: 'Tiendas'),
-          NavigationDestination(icon: Icon(Icons.event_outlined), label: 'Citas'),
-          NavigationDestination(icon: Icon(Icons.electric_moped_outlined), label: 'Mi vehículo'),
+          NavigationDestination(
+            icon: Icon(Icons.home_outlined),
+            label: 'Inicio',
+          ),
+          NavigationDestination(
+            icon: Icon(Icons.store_outlined),
+            label: 'Tiendas',
+          ),
+          NavigationDestination(
+            icon: Icon(Icons.event_outlined),
+            label: 'Citas',
+          ),
+          NavigationDestination(
+            icon: Icon(Icons.electric_moped_outlined),
+            label: 'Mi vehículo',
+          ),
         ],
       ),
     );

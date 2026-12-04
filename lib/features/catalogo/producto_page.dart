@@ -21,8 +21,8 @@ class ProductoPage extends StatelessWidget {
           body: snap.connectionState != ConnectionState.done
               ? const Center(child: CircularProgressIndicator())
               : p == null
-                  ? const Center(child: Text('Modelo no encontrado.'))
-                  : _Detalle(p),
+              ? const Center(child: Text('Modelo no encontrado.'))
+              : _Detalle(p),
         );
       },
     );
@@ -64,10 +64,13 @@ class _Detalle extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               if (p.precioActual != null)
-                Text('S/ ${p.precioActual}',
-                    style: Theme.of(context).textTheme.headlineSmall?.copyWith(
-                        color: Theme.of(context).colorScheme.primary,
-                        fontWeight: FontWeight.bold)),
+                Text(
+                  'S/ ${p.precioActual}',
+                  style: Theme.of(context).textTheme.headlineSmall?.copyWith(
+                    color: Theme.of(context).colorScheme.primary,
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
               if (p.colores.isNotEmpty) ...[
                 const SizedBox(height: 8),
                 Text('Colores: ${p.colores.join(', ')}'),
@@ -94,18 +97,25 @@ class _Detalle extends StatelessWidget {
                     : OutlinedButton.icon(
                         icon: const Icon(Icons.picture_as_pdf),
                         label: const Text('Manual de uso'),
-                        onPressed: () =>
-                            launchUrl(snap.data!, mode: LaunchMode.externalApplication),
+                        onPressed: () => launchUrl(
+                          snap.data!,
+                          mode: LaunchMode.externalApplication,
+                        ),
                       ),
               ),
               const SizedBox(height: 16),
-              Text('Ficha técnica', style: Theme.of(context).textTheme.titleMedium),
-              ...filas.map((r) => ListTile(
-                    dense: true,
-                    contentPadding: EdgeInsets.zero,
-                    title: Text(r.$1),
-                    trailing: Text(r.$2!),
-                  )),
+              Text(
+                'Ficha técnica',
+                style: Theme.of(context).textTheme.titleMedium,
+              ),
+              ...filas.map(
+                (r) => ListTile(
+                  dense: true,
+                  contentPadding: EdgeInsets.zero,
+                  title: Text(r.$1),
+                  trailing: Text(r.$2!),
+                ),
+              ),
             ],
           ),
         ),

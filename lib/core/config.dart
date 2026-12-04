@@ -13,15 +13,17 @@ class Config {
   );
 
   // Igual que frontend/lib/manuales.js: Storage público de Supabase.
-  static String get manualesBase => const String.fromEnvironment('MANUALES_BASE').isNotEmpty
+  static String get manualesBase =>
+      const String.fromEnvironment('MANUALES_BASE').isNotEmpty
       ? const String.fromEnvironment('MANUALES_BASE')
       : '$supabaseUrl/storage/v1/object/public/Greenline_database/assets/manuales_uso/';
 
   // CONTACT de frontend/lib/config.ts.
   static const whatsappNumero = '51919445661';
 
-  static Uri whatsapp(String mensaje) =>
-      Uri.parse('https://wa.me/$whatsappNumero?text=${Uri.encodeComponent(mensaje)}');
+  static Uri whatsapp(String mensaje) => Uri.parse(
+    'https://wa.me/$whatsappNumero?text=${Uri.encodeComponent(mensaje)}',
+  );
 
   static bool get supabaseConfigurado =>
       supabaseUrl.isNotEmpty && supabaseAnonKey.isNotEmpty;

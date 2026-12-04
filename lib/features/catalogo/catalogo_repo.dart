@@ -12,7 +12,8 @@ class CatalogoRepo {
   static DateTime? _cacheTs;
 
   static Future<List<Producto>> productos({bool forzar = false}) async {
-    final vigente = _cacheTs != null && DateTime.now().difference(_cacheTs!) < _ttl;
+    final vigente =
+        _cacheTs != null && DateTime.now().difference(_cacheTs!) < _ttl;
     if (!forzar && _cache != null && vigente) return _cache!;
     if (!Config.supabaseConfigurado) return const [];
 

@@ -67,12 +67,17 @@ class Producto {
     final imagenes = ((v['imagenes'] as List?) ?? [])
         .cast<Map>()
         .where((i) => i['src'] != null)
-        .where((i) =>
-            i['color'] == null || !ocultos.contains(normalizarTexto(i['color'])))
-        .map((i) => Imagen(
-              src: Config.urlAbsoluta(i['src'] as String),
-              color: i['color'] as String?,
-            ))
+        .where(
+          (i) =>
+              i['color'] == null ||
+              !ocultos.contains(normalizarTexto(i['color'])),
+        )
+        .map(
+          (i) => Imagen(
+            src: Config.urlAbsoluta(i['src'] as String),
+            color: i['color'] as String?,
+          ),
+        )
         .toList();
 
     final nombre = (v['nombre'] ?? '') as String;
@@ -106,14 +111,10 @@ String normalizarTexto(Object? texto) {
     final i = conAcento.indexOf(ch);
     buf.write(i >= 0 ? sinAcento[i] : ch);
   }
-  return buf
-      .toString()
-      .replaceAll(RegExp(r'[^a-z0-9]+'), ' ')
-      .trim();
+  return buf.toString().replaceAll(RegExp(r'[^a-z0-9]+'), ' ').trim();
 }
 
-String slugify(String texto) =>
-    normalizarTexto(texto).replaceAll(' ', '-');
+String slugify(String texto) => normalizarTexto(texto).replaceAll(' ', '-');
 
 // Todas las palabras de la consulta deben aparecer en nombre, categoría,
 // motor, batería o descripción (igual que buscarLocal del sitio).
@@ -122,9 +123,13 @@ List<Producto> buscarLocal(List<Producto> productos, String q) {
   if (palabras.isEmpty) return productos;
   return productos.where((p) {
     final texto = normalizarTexto(
-      [p.nombre, p.categoria, p.motor, p.bateria, p.descripcion]
-          .whereType<String>()
-          .join(' '),
+      [
+        p.nombre,
+        p.categoria,
+        p.motor,
+        p.bateria,
+        p.descripcion,
+      ].whereType<String>().join(' '),
     );
     return palabras.every(texto.contains);
   }).toList();

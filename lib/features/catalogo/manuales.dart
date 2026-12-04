@@ -9,10 +9,10 @@ import '../../core/config.dart';
 Map<String, String>? _porSlug;
 
 Map<String, String> indiceManuales(List<dynamic> db) => {
-      for (final m in db.cast<Map<String, dynamic>>())
-        for (final slug in (m['productos'] as List? ?? const []).cast<String>())
-          slug: m['file'] as String,
-    };
+  for (final m in db.cast<Map<String, dynamic>>())
+    for (final slug in (m['productos'] as List? ?? const []).cast<String>())
+      slug: m['file'] as String,
+};
 
 Future<Uri?> manualDe({required String slug, String? manualPdf}) async {
   if (manualPdf != null && manualPdf.isNotEmpty) {

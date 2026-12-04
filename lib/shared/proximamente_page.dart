@@ -1,7 +1,11 @@
 import 'package:flutter/material.dart';
 
 class ProximamentePage extends StatelessWidget {
-  const ProximamentePage({super.key, required this.titulo, required this.detalle});
+  const ProximamentePage({
+    super.key,
+    required this.titulo,
+    required this.detalle,
+  });
   final String titulo;
   final String detalle;
 

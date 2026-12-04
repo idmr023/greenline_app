@@ -35,7 +35,8 @@ class _CatalogoPageState extends State<CatalogoPage> {
           }
           if (snap.hasError) {
             return _Reintentar(
-              onTap: () => setState(() => _carga = CatalogoRepo.productos(forzar: true)),
+              onTap: () =>
+                  setState(() => _carga = CatalogoRepo.productos(forzar: true)),
             );
           }
           final visibles = _filtrar(snap.data ?? const []);
@@ -83,14 +84,16 @@ class _CatalogoPageState extends State<CatalogoPage> {
                 SliverPadding(
                   padding: const EdgeInsets.all(12),
                   sliver: SliverGrid.builder(
-                    gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
-                      crossAxisCount: 2,
-                      mainAxisSpacing: 12,
-                      crossAxisSpacing: 12,
-                      childAspectRatio: 0.72,
-                    ),
+                    gridDelegate:
+                        const SliverGridDelegateWithFixedCrossAxisCount(
+                          crossAxisCount: 2,
+                          mainAxisSpacing: 12,
+                          crossAxisSpacing: 12,
+                          childAspectRatio: 0.72,
+                        ),
                     itemCount: visibles.length,
-                    itemBuilder: (context, i) => _TarjetaProducto(producto: visibles[i]),
+                    itemBuilder: (context, i) =>
+                        _TarjetaProducto(producto: visibles[i]),
                   ),
                 ),
               ],
@@ -119,22 +122,31 @@ class _TarjetaProducto extends StatelessWidget {
             Expanded(
               child: img == null
                   ? const Center(child: Icon(Icons.electric_moped, size: 48))
-                  : Image.network(img, fit: BoxFit.contain, width: double.infinity),
+                  : Image.network(
+                      img,
+                      fit: BoxFit.contain,
+                      width: double.infinity,
+                    ),
             ),
             Padding(
               padding: const EdgeInsets.all(8),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(producto.nombre,
-                      maxLines: 2,
-                      overflow: TextOverflow.ellipsis,
-                      style: Theme.of(context).textTheme.titleSmall),
+                  Text(
+                    producto.nombre,
+                    maxLines: 2,
+                    overflow: TextOverflow.ellipsis,
+                    style: Theme.of(context).textTheme.titleSmall,
+                  ),
                   if (producto.precioActual != null)
-                    Text('S/ ${producto.precioActual}',
-                        style: TextStyle(
-                            color: Theme.of(context).colorScheme.primary,
-                            fontWeight: FontWeight.bold)),
+                    Text(
+                      'S/ ${producto.precioActual}',
+                      style: TextStyle(
+                        color: Theme.of(context).colorScheme.primary,
+                        fontWeight: FontWeight.bold,
+                      ),
+                    ),
                 ],
               ),
             ),

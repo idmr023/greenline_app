@@ -40,15 +40,27 @@ class CitasApi {
     final r = await _api.get('/citas/tiendas') as Map<String, dynamic>;
     return (r['tiendas'] as List)
         .cast<Map<String, dynamic>>()
-        .map((t) => TiendaCita(t['id'] as String, t['name'] as String, t['address'] as String?))
+        .map(
+          (t) => TiendaCita(
+            t['id'] as String,
+            t['name'] as String,
+            t['address'] as String?,
+          ),
+        )
         .toList();
   }
 
-  Future<List<DiaCita>> disponibilidad(String tiendaId, DateTime desde, {int dias = 14}) async {
+  Future<List<DiaCita>> disponibilidad(
+    String tiendaId,
+    DateTime desde, {
+    int dias = 14,
+  }) async {
     final hasta = desde.add(Duration(days: dias - 1));
-    final r = await _api.get(
-      '/citas/disponibilidad?tiendaId=$tiendaId&desde=${fechaIso(desde)}&hasta=${fechaIso(hasta)}',
-    ) as Map<String, dynamic>;
+    final r =
+        await _api.get(
+              '/citas/disponibilidad?tiendaId=$tiendaId&desde=${fechaIso(desde)}&hasta=${fechaIso(hasta)}',
+            )
+            as Map<String, dynamic>;
     return (r['dias'] as List)
         .cast<Map<String, dynamic>>()
         .map((d) => DiaCita(d['fecha'] as String, (d['libres'] as num).toInt()))
@@ -57,7 +69,9 @@ class CitasApi {
 
   /// Devuelve el token de gestión de la cita.
   Future<String> crear(Map<String, dynamic> datos) async {
-    final r = await _api.post('/citas', {...datos, 'canalOrigen': 'app'}) as Map<String, dynamic>;
+    final r =
+        await _api.post('/citas', {...datos, 'canalOrigen': 'app'})
+            as Map<String, dynamic>;
     return r['token'] as String;
   }
 }

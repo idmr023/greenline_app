@@ -117,7 +117,10 @@ class _CitasPageState extends State<CitasPage> {
               ),
               child: const Text('Ver mi cita'),
             ),
-            TextButton(onPressed: () => Navigator.pop(ctx), child: const Text('Listo')),
+            TextButton(
+              onPressed: () => Navigator.pop(ctx),
+              child: const Text('Listo'),
+            ),
           ],
         ),
       );
@@ -152,9 +155,13 @@ class _CitasPageState extends State<CitasPage> {
                 initialValue: _tienda?.id,
                 decoration: const InputDecoration(labelText: 'Tienda'),
                 items: _tiendas!
-                    .map((t) => DropdownMenuItem(value: t.id, child: Text(t.nombre)))
+                    .map(
+                      (t) =>
+                          DropdownMenuItem(value: t.id, child: Text(t.nombre)),
+                    )
                     .toList(),
-                onChanged: (id) => _elegirTienda(_tiendas!.firstWhere((t) => t.id == id)),
+                onChanged: (id) =>
+                    _elegirTienda(_tiendas!.firstWhere((t) => t.id == id)),
               ),
             if (_tienda != null) ...[
               const SizedBox(height: 16),
@@ -168,11 +175,16 @@ class _CitasPageState extends State<CitasPage> {
                   runSpacing: 8,
                   children: _dias!.map((d) {
                     final f = DateTime.parse(d.fecha);
-                    final etiqueta = '${_diasSemana[f.weekday - 1]} ${f.day}/${f.month}';
+                    final etiqueta =
+                        '${_diasSemana[f.weekday - 1]} ${f.day}/${f.month}';
                     return ChoiceChip(
-                      label: Text(d.libres > 0 ? etiqueta : '$etiqueta · lleno'),
+                      label: Text(
+                        d.libres > 0 ? etiqueta : '$etiqueta · lleno',
+                      ),
                       selected: _dia == d.fecha,
-                      onSelected: d.libres > 0 ? (_) => setState(() => _dia = d.fecha) : null,
+                      onSelected: d.libres > 0
+                          ? (_) => setState(() => _dia = d.fecha)
+                          : null,
                     );
                   }).toList(),
                 ),
@@ -195,9 +207,11 @@ class _CitasPageState extends State<CitasPage> {
               const SizedBox(height: 8),
               OutlinedButton.icon(
                 icon: const Icon(Icons.receipt_long),
-                label: Text(_fechaCompra == null
-                    ? 'Fecha de compra (boleta)'
-                    : 'Compra: ${fechaIso(_fechaCompra!)}'),
+                label: Text(
+                  _fechaCompra == null
+                      ? 'Fecha de compra (boleta)'
+                      : 'Compra: ${fechaIso(_fechaCompra!)}',
+                ),
                 onPressed: () async {
                   final hoy = DateTime.now();
                   final f = await showDatePicker(
@@ -220,7 +234,10 @@ class _CitasPageState extends State<CitasPage> {
               controller: _email,
               decoration: const InputDecoration(labelText: 'Correo'),
               keyboardType: TextInputType.emailAddress,
-              validator: (v) => RegExp(r'^[^@\s]+@[^@\s]+\.[^@\s]+$').hasMatch(v?.trim() ?? '')
+              validator: (v) =>
+                  RegExp(
+                    r'^[^@\s]+@[^@\s]+\.[^@\s]+$',
+                  ).hasMatch(v?.trim() ?? '')
                   ? null
                   : 'Ingresa un correo electrónico válido.',
             ),
@@ -244,7 +261,10 @@ class _CitasPageState extends State<CitasPage> {
             if (_error != null)
               Padding(
                 padding: const EdgeInsets.only(top: 8),
-                child: Text(_error!, style: TextStyle(color: Theme.of(context).colorScheme.error)),
+                child: Text(
+                  _error!,
+                  style: TextStyle(color: Theme.of(context).colorScheme.error),
+                ),
               ),
             const SizedBox(height: 16),
             FilledButton(

@@ -28,7 +28,9 @@ class TiendasPage extends StatelessWidget {
             return const Center(child: CircularProgressIndicator());
           }
           if (snap.hasError) {
-            return const Center(child: Text('No se pudieron cargar las tiendas.'));
+            return const Center(
+              child: Text('No se pudieron cargar las tiendas.'),
+            );
           }
           final tiendas = snap.data ?? const [];
           return ListView.separated(
@@ -40,17 +42,23 @@ class TiendasPage extends StatelessWidget {
               return ListTile(
                 leading: const Icon(Icons.store),
                 title: Text('${t['name'] ?? ''}'),
-                subtitle: Text([t['address'], t['district'], t['schedule']]
-                    .whereType<String>()
-                    .join('\n')),
+                subtitle: Text(
+                  [
+                    t['address'],
+                    t['district'],
+                    t['schedule'],
+                  ].whereType<String>().join('\n'),
+                ),
                 isThreeLine: true,
                 trailing: maps == null
                     ? null
                     : IconButton(
                         icon: const Icon(Icons.map),
                         tooltip: 'Ver en el mapa',
-                        onPressed: () => launchUrl(Uri.parse(maps),
-                            mode: LaunchMode.externalApplication),
+                        onPressed: () => launchUrl(
+                          Uri.parse(maps),
+                          mode: LaunchMode.externalApplication,
+                        ),
                       ),
               );
             },
