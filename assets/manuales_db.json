@@ -1,0 +1,733 @@
+[
+  {
+    "file": "Manual-de-uso-A4.pdf",
+    "name": "Manual A4",
+    "category": "VMP",
+    "slug": "manual-de-uso-a4"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-E5-27-09-22.pdf",
+    "name": "Manual E5",
+    "category": "Motos Eléctricas",
+    "slug": "greenline-manual-de-uso-e5-27-09-22"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-E5-Mini-28-10-24.pdf",
+    "name": "Manual E5 Mini",
+    "category": "Motos Eléctricas",
+    "slug": "greenline-manual-de-uso-e5-mini-28-10-24"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-F4-2024.pdf",
+    "name": "Manual F4",
+    "category": "Motos Eléctricas",
+    "slug": "greenline-manual-de-uso-f4-2024",
+    "productos": [
+      "greenline-f4-pro"
+    ]
+  },
+  {
+    "file": "Manual-de-uso-F6V25.pdf",
+    "name": "Manual F6 2025",
+    "category": "VMP",
+    "slug": "manual-de-uso-f6v25"
+  },
+  {
+    "file": "Manual-de-uso-FL2-310124.pdf",
+    "name": "Manual FL2",
+    "category": "VMP",
+    "slug": "manual-de-uso-fl2-310124",
+    "productos": [
+      "bicicleta-elctrica-plegable-fl2"
+    ]
+  },
+  {
+    "file": "Manual-de-uso-GL2.pdf",
+    "name": "Manual GL2",
+    "category": "VMP",
+    "slug": "manual-de-uso-gl2",
+    "productos": [
+      "greenline-gl3",
+      "greenline-gl4"
+    ]
+  },
+  {
+    "file": "Manual-de-uso-H5.pdf",
+    "name": "Manual H5",
+    "category": "Motos Eléctricas",
+    "slug": "manual-de-uso-h5",
+    "productos": [
+      "greenline-h5"
+    ]
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-H3-18-10-24.pdf",
+    "name": "Manual H3",
+    "category": "Motos Eléctricas",
+    "slug": "greenline-manual-de-uso-h3-18-10-24",
+    "productos": [
+      "greenline-h3-pro"
+    ]
+  },
+  {
+    "file": "Manual-de-uso-H2-min.pdf",
+    "name": "Manual H2 Mini",
+    "category": "Motos Eléctricas",
+    "slug": "manual-de-uso-h2-min"
+  },
+  {
+    "file": "GreenLine-Manual-uso-H21-180-18-05-23.pdf",
+    "name": "Manual H21",
+    "category": "Cargueros",
+    "slug": "greenline-manual-uso-h21-180-18-05-23"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-J120-31-05-2022-1.pdf",
+    "name": "Manual J120",
+    "category": "VMP",
+    "slug": "greenline-manual-de-uso-j120-31-05-2022-1"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-LEOPARD-2024-15-01-24_.pdf",
+    "name": "Manual Leopard",
+    "category": "Motos Eléctricas",
+    "slug": "greenline-manual-de-uso-leopard-2024-15-01-24-"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-LION-KING-22-09-23.pdf",
+    "name": "Manual Lion King",
+    "category": "Motos Eléctricas",
+    "slug": "greenline-manual-de-uso-lion-king-22-09-23"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-LION-LITE-8-8-22_compressed.pdf",
+    "name": "Manual Lion Lite",
+    "category": "Motos Eléctricas",
+    "slug": "greenline-manual-de-uso-lion-lite-8-8-22-compressed"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-M6-24-09-22.pdf",
+    "name": "Manual M6",
+    "category": "Motos Eléctricas",
+    "slug": "greenline-manual-de-uso-m6-24-09-22"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-M2-8-08-22_compressed.pdf",
+    "name": "Manual M2",
+    "category": "VMP",
+    "slug": "greenline-manual-de-uso-m2-8-08-22-compressed"
+  },
+  {
+    "file": "Manual-de-uso-M3-y-M3PRO.pdf",
+    "name": "Manual M3 y M3 Pro",
+    "category": "Motos Eléctricas",
+    "slug": "manual-de-uso-m3-y-m3pro",
+    "productos": [
+      "greenline-m3-pro",
+      "greenline-m3-eco"
+    ]
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-M5-MAX-25-05-22.pdf",
+    "name": "Manual M5 Max",
+    "category": "Motos Eléctricas",
+    "slug": "greenline-manual-de-uso-m5-max-25-05-22"
+  },
+  {
+    "file": "Manual-de-uso-MX6.pdf",
+    "name": "Manual MX6",
+    "category": "Motos Eléctricas",
+    "slug": "manual-de-uso-mx6",
+    "productos": [
+      "greenline-mx6"
+    ]
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-pionero-23-11-22.pdf",
+    "name": "Manual Pionero",
+    "category": "Motos Eléctricas",
+    "slug": "greenline-manual-de-uso-pionero-23-11-22"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-runner-24-11-22-2.pdf",
+    "name": "Manual Runner",
+    "category": "VMP",
+    "slug": "greenline-manual-de-uso-runner-24-11-22-2"
+  },
+  {
+    "file": "Manual-S6-PRO.pdf",
+    "name": "Manual S6 Pro",
+    "category": "VMP",
+    "slug": "manual-s6-pro",
+    "productos": [
+      "greenline-vmp-s6-pro"
+    ]
+  },
+  {
+    "file": "Manual-de-uso-SR.pdf",
+    "name": "Manual SR",
+    "category": "Motos Eléctricas",
+    "slug": "manual-de-uso-sr",
+    "productos": [
+      "greenline-sr"
+    ]
+  },
+  {
+    "file": "Manual-de-uso-T6.pdf",
+    "name": "Manual T6",
+    "category": "Motos Eléctricas",
+    "slug": "manual-de-uso-t6",
+    "productos": [
+      "greenline-t6"
+    ]
+  },
+  {
+    "file": "GreenLine-Manual-de-Uso-Modelo-TAILG-T8.pdf",
+    "name": "Manual TailG T8",
+    "category": "Motos Eléctricas",
+    "slug": "greenline-manual-de-uso-modelo-tailg-t8"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-TAILG-TM7-14-10-22.pdf",
+    "name": "Manual TM7",
+    "category": "Trimotos Eléctricas",
+    "slug": "greenline-manual-de-uso-tailg-tm7-14-10-22"
+  },
+  {
+    "file": "GreenLine_Manual_de_uso_TAILG_TM5-15-5-23.pdf",
+    "name": "Manual TM5",
+    "category": "Trimotos Eléctricas",
+    "slug": "greenline-manual-de-uso-tailg-tm5-15-5-23"
+  },
+  {
+    "file": "GreenLine-Manual-de-Uso-Modelo-TAILG-WARRIOR-2021.pdf",
+    "name": "Manual TailG Warrior",
+    "category": "Motos Eléctricas",
+    "slug": "greenline-manual-de-uso-modelo-tailg-warrior-2021"
+  },
+  {
+    "file": "Manual-de-uso-TC1-110.pdf",
+    "name": "Manual TC1-110",
+    "category": "Cargueros",
+    "slug": "manual-de-uso-tc1-110"
+  },
+  {
+    "file": "GreenLine-Manual-Uso-TC1-85-27-10-23.pdf",
+    "name": "Manual TC1",
+    "category": "Cargueros",
+    "slug": "greenline-manual-uso-tc1-85-27-10-23"
+  },
+  {
+    "file": "Manual-TC2-130.pdf",
+    "name": "Manual TC2",
+    "category": "Cargueros",
+    "slug": "manual-tc2-130"
+  },
+  {
+    "file": "Manual-TC2-160.pdf",
+    "name": "Manual TC2-160",
+    "category": "Cargueros",
+    "slug": "manual-tc2-160",
+    "productos": [
+      "greenline-tc2-160-con-techo"
+    ]
+  },
+  {
+    "file": "Manual-TC2-180.pdf",
+    "name": "Manual TC2-180",
+    "category": "Cargueros",
+    "slug": "manual-tc2-180",
+    "productos": [
+      "greenline-tc2-180a"
+    ]
+  },
+  {
+    "file": "Manual-de-uso-TC2-160-A.pdf",
+    "name": "Manual TC2-160 A",
+    "category": "Cargueros",
+    "slug": "manual-de-uso-tc2-160-a",
+    "productos": [
+      "greenline-tc2-160a"
+    ]
+  },
+  {
+    "file": "Manual-de-uso-TC2-160-POWER-PRO.pdf",
+    "name": "Manual TC2 160 POWER Pro",
+    "category": "Cargueros",
+    "slug": "manual-de-uso-tc2-160-power-pro",
+    "productos": [
+      "carguero-greenline-tc2-160-power-pro"
+    ]
+  },
+  {
+    "file": "Manual-TC2-160-TOLVA-y-CAJON.pdf",
+    "name": "Manual TC2 160 Tolva y Cajón",
+    "category": "Cargueros",
+    "slug": "manual-tc2-160-tolva-y-cajon"
+  },
+  {
+    "file": "Manual-de-uso-TM9.pdf",
+    "name": "Manual TM9",
+    "category": "Trimotos Eléctricas",
+    "slug": "manual-de-uso-tm9",
+    "productos": [
+      "trimoto-greenline-tm9"
+    ]
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-TM4-25-10-2024.pdf",
+    "name": "Manual TM4",
+    "category": "Trimotos Eléctricas",
+    "slug": "greenline-manual-de-uso-tm4-25-10-2024"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-TM3-16-11-24_compressed.pdf",
+    "name": "Manual TM3",
+    "category": "Trimotos Eléctricas",
+    "slug": "greenline-manual-de-uso-tm3-16-11-24-compressed"
+  },
+  {
+    "file": "Manual-de-uso-TM4PRO.pdf",
+    "name": "Manual TM4 Pro",
+    "category": "Trimotos Eléctricas",
+    "slug": "manual-de-uso-tm4pro"
+  },
+  {
+    "file": "Manual-de-uso-TM6L.pdf",
+    "name": "Manual TM6L",
+    "category": "Trimotos Eléctricas",
+    "slug": "manual-de-uso-tm6l"
+  },
+  {
+    "file": "Manual-de-uso-TM6PRO1.pdf",
+    "name": "Manual TM6PRO",
+    "category": "Trimotos Eléctricas",
+    "slug": "manual-de-uso-tm6pro1",
+    "productos": [
+      "trimoto-greenline-tm6-pro"
+    ]
+  },
+  {
+    "file": "Manual-de-uso-TM6V26.pdf",
+    "name": "Manual TM6 2026",
+    "category": "Trimotos Eléctricas",
+    "slug": "manual-de-uso-tm6v26"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-TM6V24-24-01-25.pdf",
+    "name": "Manual TM6V 2024",
+    "category": "Trimotos Eléctricas",
+    "slug": "greenline-manual-de-uso-tm6v24-24-01-25"
+  },
+  {
+    "file": "Manual-de-uso-TM7V25.pdf",
+    "name": "Manual TM7 2025",
+    "category": "Trimotos Eléctricas",
+    "slug": "manual-de-uso-tm7v25",
+    "productos": [
+      "trimoto-greenline-tm7-v2026"
+    ]
+  },
+  {
+    "file": "Manual-de-uso-TM8PRO.pdf",
+    "name": "Manual TM8 Pro",
+    "category": "Trimotos Eléctricas",
+    "slug": "manual-de-uso-tm8pro"
+  },
+  {
+    "file": "Manual-de-uso-TM8V2025.pdf",
+    "name": "Manual TM8 2025",
+    "category": "Trimotos Eléctricas",
+    "slug": "manual-de-uso-tm8v2025"
+  },
+  {
+    "file": "Manual-de-uso-V8.pdf",
+    "name": "Manual V8",
+    "category": "Motos Eléctricas",
+    "slug": "manual-de-uso-v8"
+  },
+  {
+    "file": "Manual-V9.pdf",
+    "name": "Manual V9",
+    "category": "Motos Eléctricas",
+    "slug": "manual-v9"
+  },
+  {
+    "file": "Manual-de-uso-V9-PRO.pdf",
+    "name": "Manual V9 Pro",
+    "category": "Motos Eléctricas",
+    "slug": "manual-de-uso-v9-pro",
+    "productos": [
+      "greenline-v9-pro"
+    ]
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-VMP-19-09-23-1.pdf",
+    "name": "Manual S8",
+    "category": "VMP",
+    "slug": "greenline-manual-de-uso-vmp-19-09-23-1"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-VMP-19-09-23.pdf",
+    "name": "Manual T5",
+    "category": "VMP",
+    "slug": "greenline-manual-de-uso-vmp-19-09-23"
+  },
+  {
+    "file": "Manual-de-uso-VMP-L3.pdf",
+    "name": "Manual VMP L3",
+    "category": "VMP",
+    "slug": "manual-de-uso-vmp-l3",
+    "productos": [
+      "greenline-vmp-l3-pro"
+    ]
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-VMP-L24-29-12-21.pdf",
+    "name": "Manual VMP L24",
+    "category": "VMP",
+    "slug": "greenline-manual-de-uso-vmp-l24-29-12-21"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-VMP-L1-21-11-23.pdf",
+    "name": "Manual VMP L1",
+    "category": "VMP",
+    "slug": "greenline-manual-de-uso-vmp-l1-21-11-23"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-VMP-L2-21-11-23.pdf",
+    "name": "Manual VMP L2",
+    "category": "VMP",
+    "slug": "greenline-manual-de-uso-vmp-l2-21-11-23"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-VMP-L24D-29-12-22-02.pdf",
+    "name": "Manual VMP L24D",
+    "category": "VMP",
+    "slug": "greenline-manual-de-uso-vmp-l24d-29-12-22-02"
+  },
+  {
+    "file": "Manual-de-uso-VMP-P01.pdf",
+    "name": "Manual VMP P01",
+    "category": "VMP",
+    "slug": "manual-de-uso-vmp-p01",
+    "productos": [
+      "greenline-vmp-p01"
+    ]
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-VMP-P12-11-10-24_compressed.pdf",
+    "name": "Manual VMP P12",
+    "category": "VMP",
+    "slug": "greenline-manual-de-uso-vmp-p12-11-10-24-compressed"
+  },
+  {
+    "file": "Manual-de-uso-VMP-S7.pdf",
+    "name": "Manual VMP S7",
+    "category": "VMP",
+    "slug": "manual-de-uso-vmp-s7"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-VMP-S1-27-12-23.pdf",
+    "name": "Manual VMP S1",
+    "category": "VMP",
+    "slug": "greenline-manual-de-uso-vmp-s1-27-12-23"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-VMP-S3-19-10-23.pdf",
+    "name": "Manual VMP S3",
+    "category": "VMP",
+    "slug": "greenline-manual-de-uso-vmp-s3-19-10-23"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-VMP-S1-27-2-23-02.pdf",
+    "name": "Manual VMP S1",
+    "category": "VMP",
+    "slug": "greenline-manual-de-uso-vmp-s1-27-2-23-02"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-VMP-S1PRO-11-10-24_compressed.pdf",
+    "name": "Manual VMP S1 Pro",
+    "category": "VMP",
+    "slug": "greenline-manual-de-uso-vmp-s1pro-11-10-24-compressed"
+  },
+  {
+    "file": "GreenLine-Manual-de-Uso-Modelo-VMP-S2X.pdf",
+    "name": "Manual VMP S2X",
+    "category": "VMP",
+    "slug": "greenline-manual-de-uso-modelo-vmp-s2x"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-VMP-S2X-26-05-23-02-.pdf",
+    "name": "Manual VMP S2X 2026 ",
+    "category": "VMP",
+    "slug": "greenline-manual-de-uso-vmp-s2x-26-05-23-02-"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-VMP-S3-26-06-23-02.pdf",
+    "name": "Manual VMP S3 ",
+    "category": "VMP",
+    "slug": "greenline-manual-de-uso-vmp-s3-26-06-23-02"
+  },
+  {
+    "file": "Manual-de-uso-VMP-S4-26-06-23-.pdf",
+    "name": "Manual VMP S4 ",
+    "category": "VMP",
+    "slug": "manual-de-uso-vmp-s4-26-06-23-",
+    "productos": [
+      "greenline-vmp-s4-pro"
+    ]
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-VMP-S5-23.pdf",
+    "name": "Manual VMP S5",
+    "category": "VMP",
+    "slug": "greenline-manual-de-uso-vmp-s5-23"
+  },
+  {
+    "file": "Manual-de-uso-VMP-S9.pdf",
+    "name": "Manual VMP S9",
+    "category": "VMP",
+    "slug": "manual-de-uso-vmp-s9-1-",
+    "productos": [
+      "greenline-vmp-s9"
+    ]
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-VMP-T3.pdf",
+    "name": "Manual VMP T3",
+    "category": "VMP",
+    "slug": "greenline-manual-de-uso-vmp-t3"
+  },
+  {
+    "file": "Manual-de-uso-VMPT4.pdf",
+    "name": "Manual VMP T4",
+    "category": "VMP",
+    "slug": "manual-de-uso-vmpt4",
+    "productos": [
+      "greenline-vmp-t4"
+    ]
+  },
+  {
+    "file": "Manual-de-uso-VMPT1-25-10-2024.pdf",
+    "name": "Manual VMP T1",
+    "category": "VMP",
+    "slug": "manual-de-uso-vmpt1-25-10-2024"
+  },
+  {
+    "file": "Manual-X3.pdf",
+    "name": "Manual X3",
+    "category": "Motos Eléctricas",
+    "slug": "manual-x3",
+    "productos": [
+      "moto-electrica-greenline-x3"
+    ]
+  },
+  {
+    "file": "Manual-X6.pdf",
+    "name": "Manual X6",
+    "category": "Motos Eléctricas",
+    "slug": "manual-x6",
+    "productos": [
+      "greenline-x6"
+    ]
+  },
+  {
+    "file": "Manual-de-uso-X6-PRO.pdf",
+    "name": "Manual X6 Pro",
+    "category": "Motos Eléctricas",
+    "slug": "manual-de-uso-x6-pro",
+    "productos": [
+      "moto-electrica-greenline-x6pro"
+    ]
+  },
+  {
+    "file": "Manual-de-uso-Y3-14-02-25.pdf",
+    "name": "Manual Y3",
+    "category": "VMP",
+    "slug": "manual-de-uso-y3-14-02-25"
+  },
+  {
+    "file": "Manual-modelo-Y5-05-03-25_comp.pdf",
+    "name": "Manual Y5",
+    "category": "Motos Eléctricas",
+    "slug": "manual-modelo-y5-05-03-25-comp",
+    "productos": [
+      "greenline-y5"
+    ]
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-J110-29-12-21.pdf",
+    "name": "Manual J110",
+    "category": "VMP",
+    "slug": "greenline-manual-de-uso-j110-29-12-21"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-VMP-P20-29-12-21.pdf",
+    "name": "Manual VMP P20",
+    "category": "VMP",
+    "slug": "greenline-manual-de-uso-vmp-p20-29-12-21"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-VMP-S2-Plus-30-12-21.pdf",
+    "name": "Manual VMP S2+",
+    "category": "VMP",
+    "slug": "greenline-manual-de-uso-vmp-s2-plus-30-12-21"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-TAILG-T16-29-12-21.pdf",
+    "name": "Manual TailG T16",
+    "category": "VMP",
+    "slug": "greenline-manual-de-uso-tailg-t16-29-12-21"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-TAILG-T20-3-0-29-12-21.pdf",
+    "name": "Manual TailG T20 3.0",
+    "category": "VMP",
+    "slug": "greenline-manual-de-uso-tailg-t20-3-0-29-12-21"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-T24.pdf",
+    "name": "Manual T24",
+    "category": "VMP",
+    "slug": "greenline-manual-de-uso-t24"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-T24-v2.pdf",
+    "name": "Manual T24 v2",
+    "category": "VMP",
+    "slug": "greenline-manual-de-uso-t24-v2"
+  },
+  {
+    "file": "Manual-de-uso-T24-2-2-22.pdf",
+    "name": "Manual T24 (2-2-22)",
+    "category": "VMP",
+    "slug": "manual-de-uso-t24-2-2-22"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-T24-3-2-22.pdf",
+    "name": "Manual T24 (3-2-22)",
+    "category": "VMP",
+    "slug": "greenline-manual-de-uso-t24-3-2-22"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-FL1-27-12-21.pdf",
+    "name": "Manual FL1",
+    "category": "VMP",
+    "slug": "greenline-manual-de-uso-fl1-27-12-21"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-A3-30-12-21.pdf",
+    "name": "Manual A3",
+    "category": "Motos Eléctricas",
+    "slug": "greenline-manual-de-uso-a3-30-12-21"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-E3-30-12-21.pdf",
+    "name": "Manual E3",
+    "category": "Motos Eléctricas",
+    "slug": "greenline-manual-de-uso-e3-30-12-21"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-F5-30-12-21.pdf",
+    "name": "Manual F5",
+    "category": "Motos Eléctricas",
+    "slug": "greenline-manual-de-uso-f5-30-12-21"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-H2-30-12-21.pdf",
+    "name": "Manual H2",
+    "category": "Motos Eléctricas",
+    "slug": "greenline-manual-de-uso-h2-30-12-21"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-LEOPARD-30-12-21.pdf",
+    "name": "Manual Leopard (2021)",
+    "category": "Motos Eléctricas",
+    "slug": "greenline-manual-de-uso-leopard-30-12-21"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-LION-30-12-21.pdf",
+    "name": "Manual Lion",
+    "category": "Motos Eléctricas",
+    "slug": "greenline-manual-de-uso-lion-30-12-21"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-M5-30-12-21.pdf",
+    "name": "Manual M5",
+    "category": "Motos Eléctricas",
+    "slug": "greenline-manual-de-uso-m5-30-12-21"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-M8-30-12-21.pdf",
+    "name": "Manual M8",
+    "category": "Motos Eléctricas",
+    "slug": "greenline-manual-de-uso-m8-30-12-21"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-Tailg-N8-30-03-22.pdf",
+    "name": "Manual TailG N8",
+    "category": "Motos Eléctricas",
+    "slug": "greenline-manual-de-uso-tailg-n8-30-03-22"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-NOAH-30-12-21.pdf",
+    "name": "Manual Noah",
+    "category": "Motos Eléctricas",
+    "slug": "greenline-manual-de-uso-noah-30-12-21"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-NS220-13-02-22.pdf",
+    "name": "Manual NS220",
+    "category": "Motos Eléctricas",
+    "slug": "greenline-manual-de-uso-ns220-13-02-22"
+  },
+  {
+    "file": "GreenLine-Manual-de-Uso-R10-30-12-21.pdf",
+    "name": "Manual R10 (2021)",
+    "category": "Motos Eléctricas",
+    "slug": "greenline-manual-de-uso-r10-30-12-21"
+  },
+  {
+    "file": "Manual-de-uso-R10-1-0.pdf",
+    "name": "Manual R10 1.0",
+    "category": "Motos Eléctricas",
+    "slug": "manual-de-uso-r10-1-0"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-R12-30-12-21.pdf",
+    "name": "Manual R12",
+    "category": "Motos Eléctricas",
+    "slug": "greenline-manual-de-uso-r12-30-12-21"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-R12-MAX-09-02.pdf",
+    "name": "Manual R12 Max",
+    "category": "Motos Eléctricas",
+    "slug": "greenline-manual-de-uso-r12-max-09-02"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-XT-12-29-03-22.pdf",
+    "name": "Manual XT-12",
+    "category": "Motos Eléctricas",
+    "slug": "greenline-manual-de-uso-xt-12-29-03-22"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-TAILG-TM6X-2-0-29-12-21.pdf",
+    "name": "Manual TailG TM6X 2.0",
+    "category": "Trimotos Eléctricas",
+    "slug": "greenline-manual-de-uso-tailg-tm6x-2-0-29-12-21"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-TM8X-2-0-29-12-21.pdf",
+    "name": "Manual TM8X 2.0",
+    "category": "Trimotos Eléctricas",
+    "slug": "greenline-manual-de-uso-tm8x-2-0-29-12-21"
+  },
+  {
+    "file": "GreenLine-Manual-de-uso-TEC-T8-29-12-21.pdf",
+    "name": "Manual TEC T8",
+    "category": "Cargueros",
+    "slug": "greenline-manual-de-uso-tec-t8-29-12-21"
+  }
+]

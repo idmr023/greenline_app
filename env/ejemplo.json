@@ -1,0 +1,6 @@
+{
+  "API_URL": "https://greenline-723h.onrender.com/api",
+  "SITE_URL": "https://www.glperu.com",
+  "SUPABASE_URL": "https://<proyecto>.supabase.co",
+  "SUPABASE_ANON_KEY": "<clave-publica>"
+}
