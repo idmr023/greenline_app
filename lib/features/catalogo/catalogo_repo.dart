@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../../core/config.dart';
@@ -24,7 +25,9 @@ class CatalogoRepo {
           .order('created_at', ascending: false);
       _cache = filas.map(Producto.desdeVista).toList();
       _cacheTs = DateTime.now();
-    } catch (_) {
+    } catch (e, st) {
+      debugPrint('CatalogoRepo: error al cargar el catálogo: $e');
+      debugPrintStack(stackTrace: st, maxFrames: 5);
       if (_cache == null) rethrow;
     }
     return _cache!;
