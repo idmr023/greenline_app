@@ -1,9 +1,11 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../../core/api_client.dart';
 import '../../core/config.dart';
 import 'citas_api.dart';
+import 'mis_citas_store.dart';
 
 const _diasSemana = ['lun', 'mar', 'mié', 'jue', 'vie', 'sáb', 'dom'];
 
@@ -100,6 +102,7 @@ class _CitasPageState extends State<CitasPage> {
         'fecha': _dia,
         if (_fechaCompra != null) 'fechaCompra': fechaIso(_fechaCompra!),
       });
+      await MisCitasStore.agregar(token);
       if (!mounted) return;
       await showDialog<void>(
         context: context,
@@ -107,7 +110,7 @@ class _CitasPageState extends State<CitasPage> {
           title: const Text('Cita registrada'),
           content: Text(
             'Tu cita para el $_dia en ${_tienda!.nombre} quedó pendiente. '
-            'La tienda la confirmará por correo.',
+            'La tienda la confirmará por correo. La verás en Mis citas.',
           ),
           actions: [
             TextButton(
@@ -124,6 +127,11 @@ class _CitasPageState extends State<CitasPage> {
           ],
         ),
       );
+      if (!mounted) return;
+      if (context.canPop()) {
+        context.pop();
+        return;
+      }
       _form.currentState!.reset();
       setState(() => _dia = null);
       if (_tienda != null) _elegirTienda(_tienda!);
@@ -144,7 +152,7 @@ class _CitasPageState extends State<CitasPage> {
       body: Form(
         key: _form,
         child: ListView(
-          padding: const EdgeInsets.all(16),
+          padding: const EdgeInsets.fromLTRB(20, 8, 20, 32),
           children: [
             if (_tiendas == null && _error == null)
               const LinearProgressIndicator()
@@ -224,12 +232,14 @@ class _CitasPageState extends State<CitasPage> {
                 },
               ),
             ],
+            const SizedBox(height: 12),
             TextFormField(
               controller: _nombre,
               decoration: const InputDecoration(labelText: 'Nombre'),
               textCapitalization: TextCapitalization.words,
               validator: (v) => _requerido(v, 2, 'Ingresa tu nombre.'),
             ),
+            const SizedBox(height: 12),
             TextFormField(
               controller: _email,
               decoration: const InputDecoration(labelText: 'Correo'),
@@ -241,17 +251,20 @@ class _CitasPageState extends State<CitasPage> {
                   ? null
                   : 'Ingresa un correo electrónico válido.',
             ),
+            const SizedBox(height: 12),
             TextFormField(
               controller: _telefono,
               decoration: const InputDecoration(labelText: 'Teléfono'),
               keyboardType: TextInputType.phone,
               validator: (v) => _requerido(v, 7, 'Ingresa tu teléfono.'),
             ),
+            const SizedBox(height: 12),
             TextFormField(
               controller: _vehiculo,
               decoration: const InputDecoration(labelText: 'Vehículo (modelo)'),
               validator: (v) => _requerido(v, 2, 'Indica el vehículo.'),
             ),
+            const SizedBox(height: 12),
             TextFormField(
               controller: _notas,
               decoration: const InputDecoration(labelText: 'Notas (opcional)'),
@@ -266,7 +279,7 @@ class _CitasPageState extends State<CitasPage> {
                   style: TextStyle(color: Theme.of(context).colorScheme.error),
                 ),
               ),
-            const SizedBox(height: 16),
+            const SizedBox(height: 20),
             FilledButton(
               onPressed: _enviando ? null : _enviar,
               child: Text(_enviando ? 'Enviando...' : 'Agendar'),

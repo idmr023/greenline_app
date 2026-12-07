@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../../core/config.dart';
+import '../juego/juego_page.dart';
 import 'catalogo_repo.dart';
 import 'manuales.dart';
 import 'producto.dart';
@@ -74,6 +76,14 @@ class _Detalle extends StatelessWidget {
               if (p.colores.isNotEmpty) ...[
                 const SizedBox(height: 8),
                 Text('Colores: ${p.colores.join(', ')}'),
+              ],
+              if (modelosJuego.contains(p.slug)) ...[
+                const SizedBox(height: 16),
+                OutlinedButton.icon(
+                  icon: const Icon(Icons.sports_esports_outlined, size: 20),
+                  label: const Text('Ármalo en el juego'),
+                  onPressed: () => context.push('/juego?modelo=${p.slug}'),
+                ),
               ],
               if (p.descripcion != null) ...[
                 const SizedBox(height: 12),

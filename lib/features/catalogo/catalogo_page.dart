@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../core/tema.dart';
+import '../juego/juego_page.dart';
 import 'catalogo_repo.dart';
 import 'producto.dart';
 
@@ -26,7 +28,25 @@ class _CatalogoPageState extends State<CatalogoPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Catálogo')),
+      appBar: AppBar(
+        toolbarHeight: 64,
+        title: const Text.rich(
+          TextSpan(
+            children: [
+              TextSpan(
+                text: 'Green',
+                style: TextStyle(color: Marca.verde),
+              ),
+              TextSpan(text: 'Line'),
+            ],
+          ),
+        ),
+        titleTextStyle: Theme.of(context).appBarTheme.titleTextStyle?.copyWith(
+          fontSize: 24,
+          fontWeight: FontWeight.w700,
+          letterSpacing: -0.6,
+        ),
+      ),
       body: FutureBuilder<List<Producto>>(
         future: _carga,
         builder: (context, snap) {
@@ -50,24 +70,28 @@ class _CatalogoPageState extends State<CatalogoPage> {
               slivers: [
                 SliverToBoxAdapter(
                   child: Padding(
-                    padding: const EdgeInsets.fromLTRB(16, 8, 16, 8),
-                    child: TextField(
-                      decoration: const InputDecoration(
-                        prefixIcon: Icon(Icons.search),
-                        hintText: 'Buscar modelo',
-                        border: OutlineInputBorder(),
-                        isDense: true,
-                      ),
-                      onChanged: (v) => setState(() => _q = v),
+                    padding: const EdgeInsets.fromLTRB(20, 4, 20, 12),
+                    child: Column(
+                      children: [
+                        const BannerJuego(),
+                        const SizedBox(height: 16),
+                        TextField(
+                          decoration: const InputDecoration(
+                            prefixIcon: Icon(Icons.search, color: Marca.texto2),
+                            hintText: 'Buscar modelo',
+                          ),
+                          onChanged: (v) => setState(() => _q = v),
+                        ),
+                      ],
                     ),
                   ),
                 ),
                 SliverToBoxAdapter(
                   child: SizedBox(
-                    height: 48,
+                    height: 44,
                     child: ListView(
                       scrollDirection: Axis.horizontal,
-                      padding: const EdgeInsets.symmetric(horizontal: 12),
+                      padding: const EdgeInsets.symmetric(horizontal: 16),
                       children: [null, ...categorias].map((c) {
                         return Padding(
                           padding: const EdgeInsets.symmetric(horizontal: 4),
@@ -82,14 +106,14 @@ class _CatalogoPageState extends State<CatalogoPage> {
                   ),
                 ),
                 SliverPadding(
-                  padding: const EdgeInsets.all(12),
+                  padding: const EdgeInsets.fromLTRB(20, 12, 20, 24),
                   sliver: SliverGrid.builder(
                     gridDelegate:
                         const SliverGridDelegateWithFixedCrossAxisCount(
                           crossAxisCount: 2,
-                          mainAxisSpacing: 12,
-                          crossAxisSpacing: 12,
-                          childAspectRatio: 0.72,
+                          mainAxisSpacing: 14,
+                          crossAxisSpacing: 14,
+                          childAspectRatio: 0.70,
                         ),
                     itemCount: visibles.length,
                     itemBuilder: (context, i) =>
@@ -120,16 +144,21 @@ class _TarjetaProducto extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Expanded(
-              child: img == null
-                  ? const Center(child: Icon(Icons.electric_moped, size: 48))
-                  : Image.network(
-                      img,
-                      fit: BoxFit.contain,
-                      width: double.infinity,
-                    ),
+              child: Container(
+                width: double.infinity,
+                color: Marca.fondo,
+                padding: const EdgeInsets.all(12),
+                child: img == null
+                    ? const Icon(
+                        Icons.electric_moped_outlined,
+                        size: 48,
+                        color: Marca.texto2,
+                      )
+                    : Image.network(img, fit: BoxFit.contain),
+              ),
             ),
             Padding(
-              padding: const EdgeInsets.all(8),
+              padding: const EdgeInsets.fromLTRB(12, 10, 12, 12),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
@@ -137,16 +166,21 @@ class _TarjetaProducto extends StatelessWidget {
                     producto.nombre,
                     maxLines: 2,
                     overflow: TextOverflow.ellipsis,
-                    style: Theme.of(context).textTheme.titleSmall,
+                    style: Theme.of(
+                      context,
+                    ).textTheme.titleSmall?.copyWith(height: 1.25),
                   ),
-                  if (producto.precioActual != null)
+                  if (producto.precioActual != null) ...[
+                    const SizedBox(height: 4),
                     Text(
                       'S/ ${producto.precioActual}',
-                      style: TextStyle(
-                        color: Theme.of(context).colorScheme.primary,
-                        fontWeight: FontWeight.bold,
+                      style: const TextStyle(
+                        color: Marca.verde,
+                        fontWeight: FontWeight.w700,
+                        fontSize: 15,
                       ),
                     ),
+                  ],
                 ],
               ),
             ),
