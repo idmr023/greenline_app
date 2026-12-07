@@ -10,7 +10,7 @@ import 'features/citas/mis_citas_page.dart';
 import 'features/juego/juego_page.dart';
 import 'features/perfil/perfil_page.dart';
 import 'features/tiendas/tiendas_page.dart';
-import 'shared/proximamente_page.dart';
+import 'features/vehiculo/vehiculo_page.dart';
 
 final router = GoRouter(
   initialLocation: '/',
@@ -28,15 +28,7 @@ final router = GoRouter(
         ),
         StatefulShellBranch(
           routes: [
-            GoRoute(
-              path: '/vehiculo',
-              builder: (_, _) => const ProximamentePage(
-                titulo: 'Mi vehículo',
-                icono: Icons.electric_moped_outlined,
-                detalle:
-                    'Aquí verás tu vehículo, su llave NFC y el GPS. Próximamente.',
-              ),
-            ),
+            GoRoute(path: '/vehiculo', builder: (_, _) => const VehiculoPage()),
           ],
         ),
         StatefulShellBranch(

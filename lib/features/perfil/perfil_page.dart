@@ -77,7 +77,7 @@ class PerfilPage extends StatelessWidget {
               _Opcion(
                 icono: Icons.electric_moped_outlined,
                 texto: 'Mi vehículo',
-                detalle: 'Próximamente',
+                detalle: 'Llave NFC y GPS (demo)',
                 onTap: () => context.go('/vehiculo'),
               ),
               _Opcion(
